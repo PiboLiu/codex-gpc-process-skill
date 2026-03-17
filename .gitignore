@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+*_orig.csv
+*_norm.csv
+*_MnMwPDI.tif
+*_summary.txt

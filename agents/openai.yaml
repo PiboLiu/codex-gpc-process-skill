@@ -1,0 +1,4 @@
+skill:
+  display_name: "Codex GPC Process Skill"
+  short_description: "Process GPC .arw + PDF batches into plots, Mn/Mw summaries, and optional Notion uploads"
+  default_prompt: "Process this GPC batch, extract Mn and Mw, generate plots and a summary, and upload images to Notion if requested."
