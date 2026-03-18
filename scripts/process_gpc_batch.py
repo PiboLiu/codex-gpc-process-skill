@@ -170,6 +170,11 @@ def format_metric_value(value: float | None) -> str:
     return f"{value:.0f}"
 
 
+def format_pdi(value: float | None) -> str:
+    """Format PDI to 3 decimal places, or 'NA' if unavailable."""
+    return f"{value:.3f}" if value is not None else "NA"
+
+
 def build_legend_label(stem: str, metrics: list[dict]) -> str:
     """Build a plot legend from extracted metrics."""
     if not metrics:
@@ -179,14 +184,14 @@ def build_legend_label(stem: str, metrics: list[dict]) -> str:
         item = metrics[0]
         return (
             f"{stem} | Mn={format_metric_value(item['Mn'])} "
-            f"Mw={format_metric_value(item['Mw'])} PDI={item['PDI']:.3f}"
+            f"Mw={format_metric_value(item['Mw'])} PDI={format_pdi(item['PDI'])}"
         )
 
     parts = []
     for item in metrics[:2]:
         parts.append(
             f"D{item['distribution_id']} Mn={format_metric_value(item['Mn'])} "
-            f"Mw={format_metric_value(item['Mw'])} PDI={item['PDI']:.3f}"
+            f"Mw={format_metric_value(item['Mw'])} PDI={format_pdi(item['PDI'])}"
         )
 
     label = f"{stem} | " + " | ".join(parts)

@@ -70,8 +70,11 @@ Also include:
 
 ### 6. Publish to Notion when requested
 
+Notion upload is handled by the **trendradar-notion-sync-skill** (private skill).
+When a Notion page ID is provided, delegate the upload step to that skill.
+
 Preferred path:
-- local Notion API only
+- local Notion API only (via trendradar-notion-sync-skill)
 
 Do not use:
 - Notion MCP
@@ -81,8 +84,9 @@ Auth:
 - `NOTION_TOKEN` must exist in the user environment
 
 Upload policy:
-- upload generated image files by default
+- upload generated image files by default (combined overlay first, then per-sample)
 - upload raw `.arw` or PDFs only if the user explicitly asks for file attachments
+- append a Mn/Mw/PDI data table to the same Notion page
 
 ## Scripts
 
