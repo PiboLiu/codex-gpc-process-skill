@@ -70,11 +70,11 @@ Also include:
 
 ### 6. Publish to Notion when requested
 
-Notion upload is handled by the **trendradar-notion-sync-skill** (private skill).
+Notion upload is handled by the **notion-page-database-ops-skill** (private skill).
 When a Notion page ID is provided, delegate the upload step to that skill.
 
 Preferred path:
-- local Notion API only (via trendradar-notion-sync-skill)
+- local Notion API only (via notion-page-database-ops-skill)
 
 Do not use:
 - Notion MCP

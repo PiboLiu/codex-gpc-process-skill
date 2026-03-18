@@ -6,12 +6,12 @@ skill:
     Process this GPC batch. Extract Mn and Mw from the PDF reports, derive PDI,
     generate normalized plots for each sample and a combined overlay, and write
     a batch summary. If a Notion page ID is provided, upload the plots and
-    summary table using the trendradar-notion-sync-skill.
+    summary table using the notion-page-database-ops-skill.
   instructions: |
     Use scripts/process_gpc_batch.py for folder-based batch processing.
     Use scripts/plot_gpc_curve.py for direct per-file plotting.
     Follow SKILL.md for the full workflow, failure handling, and output format.
-    For Notion uploads, use the trendradar-notion-sync-skill (see below).
+    For Notion uploads, use the notion-page-database-ops-skill (see below).
   tools:
     - bash
     - read

@@ -3,13 +3,13 @@
 ## Implementation
 
 Notion upload is NOT implemented in this skill.
-Use the **trendradar-notion-sync-skill** (private, `github.com/PiboLiu/trendradar-notion-sync-skill`)
+Use the **notion-page-database-ops-skill** (`github.com/PiboLiu/notion-page-database-ops-skill`)
 to perform the actual upload. That skill provides the local Notion API helper
 that supports file uploads and page attachment.
 
 ## Rule
 
-Use the local Notion API path provided by trendradar-notion-sync-skill.
+Use the local Notion API path provided by notion-page-database-ops-skill.
 
 Do not use:
 - Notion MCP
